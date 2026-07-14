@@ -1,0 +1,14 @@
+{
+  "experiment_name": "wwm_msra",
+  "model_path": "pretrained_models/chinese-bert-wwm",
+  "train_file": "data/msra/train.txt",
+  "dev_file": "data/msra/dev.txt",
+  "test_file": "data/msra/test.txt",
+  "output_dir": "outputs/wwm_msra",
+  "max_length": 512,
+  "learning_rate": 0.00002,
+  "batch_size": 16,
+  "epochs": 5,
+  "weight_decay": 0.01,
+  "seed": 42
+}

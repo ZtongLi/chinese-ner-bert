@@ -1,0 +1,14 @@
+{
+  "experiment_name": "bert_msra",
+  "model_path": "pretrained_models/bert-base-chinese",
+  "train_file": "data/msra/train.txt",
+  "dev_file": "data/msra/dev.txt",
+  "test_file": "data/msra/test.txt",
+  "output_dir": "outputs/bert_msra",
+  "max_length": 512,
+  "learning_rate": 0.00002,
+  "batch_size": 16,
+  "epochs": 5,
+  "weight_decay": 0.01,
+  "seed": 42
+}

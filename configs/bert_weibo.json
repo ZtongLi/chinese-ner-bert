@@ -1,0 +1,14 @@
+{
+  "experiment_name": "bert_weibo",
+  "model_path": "pretrained_models/bert-base-chinese",
+  "train_file": "data/weibo/train.txt",
+  "dev_file": "data/weibo/dev.txt",
+  "test_file": "data/weibo/test.txt",
+  "output_dir": "outputs/bert_weibo",
+  "max_length": 512,
+  "learning_rate": 0.00002,
+  "batch_size": 16,
+  "epochs": 5,
+  "weight_decay": 0.01,
+  "seed": 42
+}
